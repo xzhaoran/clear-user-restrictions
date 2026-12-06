@@ -45,9 +45,6 @@ sh /data/adb/modules/clear_user_restrictions/service.sh --check
 
 - Android 16 的 `pm` 要求数值 `1`/`0`，传 `true`/`false` 会报
   `Error: valid value not specified`。
-- post-fs-data 阶段无法完成此操作：`system_server` 未启动、`pm` 不可用，
   且 Android 16 上 restriction 没有稳定的 XML 文件可改（`restrictions.xml` 不存在）。
 - 恢复 / 卸载：删除 `/data/adb/modules/clear_user_restrictions`
   （或 `/data/adb/modules_update/clear_user_restrictions`）后重启。
-- 如果设备以后真的转为 DeviceOwner，AOSP 可能会把 clone/private profile
-  的默认值重新注入；模块的守护循环能处理一部分，但不保证永久生效。
