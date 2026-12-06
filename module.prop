@@ -1,0 +1,6 @@
+id=clear_user_restrictions
+name=清除用户限制
+version=1.0.0
+versionCode=1
+author=dsh
+description=开机自动清除 no_add_user、no_add_clone_profile、no_add_private_profile、no_add_managed_profile，让应用克隆、私密空间和工作资料保持可用。
